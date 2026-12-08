@@ -1,34 +1,35 @@
 # Judge scorecard — Your Houseplant's One-Line Review of You
 
-Criteria, in the judge's order: (1) a houseplant's one-line review of its
-caretaker in the plant's own voice; (2) reads as a plant judging its human;
-(3) comic timing; (4) originality — a fresh observation, not a familiar
-caretaking joke; (5) economy — every word earns its place. Gate: 1–199
-characters. Scored 0–5 per criterion, criterion order breaks ties.
+Criteria, in the judge's order:
+1. A houseplant's one-line review of its caretaker, in the plant's own voice.
+2. Reads as a plant judging its human.
+3. Comic timing: the joke lands cleanly.
+4. Originality: a fresh observation, not a familiar caretaking joke.
+5. Economy: every word earns its place.
 
-| # | Candidate | Chars | 1 | 2 | 3 | 4 | 5 | Note |
-|---|-----------|-------|---|---|---|---|---|------|
-| 1 | His rain is seasonal; his apologies are perennial. | 50 | 5 | 5 | 5 | 5 | 5 | Watering renamed "rain" is the plant's own word for it; seasonal/perennial is plant vocabulary turned into the verdict, and the second clause lands the joke with no wasted word. |
-| 2 | He bought me for calm, then panicked at every yellow leaf like I was resigning. | 80 | 5 | 4 | 5 | 4 | 4 | Strong twist, but "bought me for calm" is a familiar wellness-plant setup. |
-| 3 | Excellent at praise, terrifying with scissors, and somehow I'm the dramatic one. | 82 | 5 | 5 | 4 | 4 | 4 | Pruning menace is fresh; the list rhythm is a touch long. |
-| 4 | Survived his vacation, his breakup, and his 'new routine' — I am the stable one here. | 87 | 5 | 4 | 4 | 4 | 4 | Plant as the stable partner; three-beat list is a common shape. |
-| 5 | He rotates me toward the light, then sits in the dark refreshing a screen that never grows. | 93 | 5 | 5 | 4 | 4 | 3 | Lovely plant's-eye view of a phone, but the longest of the finalists. |
-| 6 | ★★☆☆☆: excellent sunlight, erratic rain, and he keeps calling my survival 'our little comeback.' | 101 | 5 | 4 | 4 | 4 | 3 | Explicit review format; star glyphs and length cost economy. |
-| 7 | I lean toward the sun; he leans toward the fridge. Only one of us is growing. | 77 | 5 | 5 | 4 | 3 | 4 | Clean parallel, but fridge/growing is a well-worn pairing. |
-| 8 | He checks my soil with one finger and his own life with none. | 62 | 5 | 4 | 4 | 4 | 5 | Tight and dry; soil-check detail is insider-true. |
-| 9 | Great landlord: sunny room, rent is oxygen, repairs are mostly apologies. | 74 | 5 | 4 | 4 | 4 | 4 | Landlord frame is charming, slightly explained. |
-| 10 | He moved me six times for 'better light' and still wonders why I have trust issues with windows. | 98 | 5 | 4 | 3 | 4 | 3 | Funny, but "trust issues" is human therapy-speak, not plant voice. |
-| 11 | Watering: seasonal. Apologies: perennial. Landlord: sincere. | 61 | 5 | 4 | 4 | 5 | 5 | Same engine as #1 in report-card form; "sincere" softens the punch. |
-| 12 | I produce oxygen all day; he produces excuses at night. We both call it work. | 78 | 5 | 4 | 4 | 3 | 4 | Oxygen/excuses parallel is neat but familiar. |
+Scores are 1–5 per criterion, weighted by order (earlier criteria break ties).
 
-## Pick
+| # | Candidate | 1 | 2 | 3 | 4 | 5 | Note |
+|---|-----------|---|---|---|---|---|------|
+| 1 | Two stars: he bought a moisture meter to confirm I'm thirsty, then left us both to sit with the diagnosis. | 5 | 5 | 5 | 5 | 4 | Star rating frames the review; the gadget proves neglect instead of fixing it, and "sit with the diagnosis" lands the twist. |
+| 2 | Two stars: he checks my soil with one finger, nods like a doctor, and prescribes himself another week off. | 5 | 5 | 5 | 4 | 5 | Specific gesture, clean doctor twist; slightly more familiar than the meter. |
+| 3 | He moved me closer to the window for my health, then closed the blinds so his screen wouldn't glare. | 4 | 5 | 5 | 5 | 4 | Fresh modern conflict, but no explicit review framing. |
+| 4 | He talks to me daily and waters me quarterly — great listener, unreliable rain. | 4 | 5 | 5 | 3 | 5 | Punchy, but talk-vs-water is a familiar joke. |
+| 5 | My caretaker's love language is buying me a friend instead of watering either of us. | 4 | 5 | 4 | 5 | 4 | Original, though the neglect is one step removed. |
+| 6 | One star for consistency: my soil knows drought and drowning, but has never met Tuesday. | 5 | 5 | 4 | 4 | 4 | Good rhythm; drought/flood is a well-worn pairing. |
+| 7 | He calls me low-maintenance because he has outsourced my survival to my own stubbornness. | 4 | 5 | 4 | 4 | 4 | Sharp voice, softer landing. |
+| 8 | Three stars: he remembers my name, forgets my roots, and mistook my new leaf for forgiveness. | 5 | 5 | 4 | 4 | 3 | Lovely leaf beat, a touch long. |
+| 9 | I am not dying dramatically; I am filing my resignation one yellow leaf at a time. | 3 | 5 | 4 | 4 | 4 | Strong plant voice, but reviews itself more than the caretaker. |
+| 10 | Excellent landlord, terrible climate: rent is free, rain is seasonal, and the sun is a story he tells guests. | 4 | 5 | 4 | 4 | 3 | Dense, but three beats dilute the landing. |
+| 11 | He bought me for the aesthetic, then acted surprised that the aesthetic needed drinking. | 4 | 4 | 4 | 3 | 5 | Tight; aesthetic-plant joke is familiar. |
+| 12 | Five stars for intentions, one for follow-through: I have photosynthesized mostly on hope and hallway light. | 5 | 5 | 3 | 4 | 3 | Clear review, joke arrives late. |
+| 13 | I lean toward the light he keeps promising, while he leans on my resilience and calls it care. | 4 | 5 | 3 | 4 | 4 | Elegant parallel, more poem than punchline. |
+| 14 | I survived his vacation, his breakup, and his new watering app; only one of those sent notifications. | 3 | 4 | 4 | 5 | 3 | Fresh app angle, but the caretaker review is indirect. |
 
-Candidate 1: "His rain is seasonal; his apologies are perennial."
+## Winner
 
-It wins criterion 2 outright — only the plant would call its watering "rain"
-and grade a human in growing-season terms — and criterion 4, since no
-familiar caretaking joke (forgotten watering, talking to plants, yellow-leaf
-panic) is anywhere in it. The semicolon sets a metronome and "perennial"
-lands as both the punchline and the plant's own timescale. At 50 characters
-it is also the most economical finalist, so no later criterion can take the
-pairwise win away from it.
+Candidate 1. It is unmistakably a review (two stars), spoken by the plant
+("I'm thirsty"), and the observation is specific and modern: the caretaker
+invested in measuring the problem rather than solving it. The final phrase
+turns neglect into a shared, absurd vigil, so the joke lands on the last
+word. Title: "Moisture Meter, No Water: a two-star diagnosis".
